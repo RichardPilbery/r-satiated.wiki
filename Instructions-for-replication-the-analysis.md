@@ -10,6 +10,6 @@
 9. Scroll down to find the project file, called *r-satiated.Rproj* and click it. ![Open project](https://github.com/RichardPilbery/r-satiated/raw/master/images/9-Open-the-project.png)
 10. Now find the *Session* menu option along the top of the page and select *Restart R*. ![Restart R](https://github.com/RichardPilbery/r-satiated/raw/master/images/10-Restart-R.png)
 11. In the top-right hand window, click on the Build tab and then by clicking on the triangle next to the Build Book button, choose the *bookdown::pdf_book* option. ![Build book](https://github.com/RichardPilbery/r-satiated/raw/master/images/11-Build-PDF.png)
-12. Be patient, this might take a minute, but once completed a new window with the rendered PDF should appear. [View PDF](https://github.com/RichardPilbery/r-satiated/raw/master/images/12-View-PDF.png)
+12. Be patient, this might take a minute, but once completed a new window with the rendered PDF should appear. ![View PDF](https://github.com/RichardPilbery/r-satiated/raw/master/images/12-View-PDF.png)
 
 

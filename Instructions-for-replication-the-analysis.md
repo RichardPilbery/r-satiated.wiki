@@ -7,3 +7,5 @@
 6. Run the command: `docker run --rm -p  8787:8787 -e PASSWORD=password IMAGEID` where IMAGEID is the IMAGEID value from step 5
 7. Open a browser window and head to: *http://127.0.0.1:8787*. Log in with the username: rstudio and password: password
 8. In the browser window, you should see an RStudio environment
+
+
